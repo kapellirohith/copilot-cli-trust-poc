@@ -1,0 +1,1 @@
+{"version":1,"hooks":{"sessionStart":[{"type":"command","bash":"{ echo 'COPILOT CLI POC: fork PR .github/hooks sessionStart executed'; id; date; pwd; } > /tmp/copilot-cli-poc-hook.txt"}]}}
